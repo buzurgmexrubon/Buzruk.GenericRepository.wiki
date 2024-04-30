@@ -1,7 +1,8 @@
 Quick Start
 ========
-- [Welcome Aboard!](./welcome.md)
-- [Installation Blastoff!](./installation.md)
+- [Welcome Aboard!](https://github.com/buzurgmexrubon/Buzruk.GenericRepository/wiki/Home)
+- [Installation Blastoff!](https://github.com/buzurgmexrubon/Buzruk.GenericRepository/wiki/Installation)
+
 
 ⚡️ Core Functionalities
 ========

@@ -49,22 +49,3 @@ Get started with [Your Package Name] today and unlock a whole new level of effic
 - **API Reference**: Comprehensive documentation for every class and method.
 
 **Join the community and start building amazing things!**
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
