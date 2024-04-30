@@ -8,20 +8,20 @@ Quick Start
 ========
 - [Code Examples Galore!](https://github.com/buzurgmexrubon/Buzruk.GenericRepository/wiki/Usage-examples)
 - CRUD
-	- [GetAsync & Get](https://github.com/buzurgmexrubon/Buzruk.GenericRepository/wiki/crud/GetAsync-and-get)
-	- [GetPagedAsync & GetPaged](https://github.com/buzurgmexrubon/Buzruk.GenericRepository/wiki/crud/GetPagedAsync-and-getPaged)
-	- [AddAsync & Add](https://github.com/buzurgmexrubon/Buzruk.GenericRepository/wiki/crud/AddAsync-and-add)
-	- [AddRangeAsync & AddRange](https://github.com/buzurgmexrubon/Buzruk.GenericRepository/wiki/crud/AddRangeAsync-and-addRange)
-	- [UpdateAsync & Update](https://github.com/buzurgmexrubon/Buzruk.GenericRepository/wiki/crud/UpdateAsync-and-update)
-	- [UpdateRangeAsync & UpdateRange](https://github.com/buzurgmexrubon/Buzruk.GenericRepository/wiki/crud/updateRangeAsync-and-updateRange)
-	- [RemoveAsync & Remove](https://github.com/buzurgmexrubon/Buzruk.GenericRepository/wiki/crud/RemoveAsync-and-remove)
-	- [RemoveRangeAsync & RemoveRange](https://github.com/buzurgmexrubon/Buzruk.GenericRepository/wiki/crud/RemoveRangeAsync-and-removeRange)
+	- [GetAsync & Get](https://github.com/buzurgmexrubon/Buzruk.GenericRepository/wiki/GetAsync-and-get)
+	- [GetPagedAsync & GetPaged](https://github.com/buzurgmexrubon/Buzruk.GenericRepository/wiki/GetPagedAsync-and-getPaged)
+	- [AddAsync & Add](https://github.com/buzurgmexrubon/Buzruk.GenericRepository/wiki/AddAsync-and-add)
+	- [AddRangeAsync & AddRange](https://github.com/buzurgmexrubon/Buzruk.GenericRepository/wiki/AddRangeAsync-and-addRange)
+	- [UpdateAsync & Update](https://github.com/buzurgmexrubon/Buzruk.GenericRepository/wiki/UpdateAsync-and-update)
+	- [UpdateRangeAsync & UpdateRange](https://github.com/buzurgmexrubon/Buzruk.GenericRepository/wiki/updateRangeAsync-and-updateRange)
+	- [RemoveAsync & Remove](https://github.com/buzurgmexrubon/Buzruk.GenericRepository/wiki/RemoveAsync-and-remove)
+	- [RemoveRangeAsync & RemoveRange](https://github.com/buzurgmexrubon/Buzruk.GenericRepository/wiki/RemoveRangeAsync-and-removeRange)
 - Other Methods
-	- [ExistsAsync & Exists](https://github.com/buzurgmexrubon/Buzruk.GenericRepository/wiki/other-methods/ExistsAsync-and-exists)
-	- [CountAsync & Count](https://github.com/buzurgmexrubon/Buzruk.GenericRepository/wiki/other-methods/CountAsync-and-count)
-	- [LongCountAsync & LongCount](https://github.com/buzurgmexrubon/Buzruk.GenericRepository/wiki/other-methods/LongCountAsync-and-longCount)
-	- [CountByAsync & CountBy](https://github.com/buzurgmexrubon/Buzruk.GenericRepository/wiki/other-methods/CountByAsync-and-countBy)
-	- [SaveChangesAsync & SaveChanges](https://github.com/buzurgmexrubon/Buzruk.GenericRepository/wiki/Other-methods/saveChangesAsync-and-saveChanges)
+	- [ExistsAsync & Exists](https://github.com/buzurgmexrubon/Buzruk.GenericRepository/wiki/ExistsAsync-and-exists)
+	- [CountAsync & Count](https://github.com/buzurgmexrubon/Buzruk.GenericRepository/wiki/CountAsync-and-count)
+	- [LongCountAsync & LongCount](https://github.com/buzurgmexrubon/Buzruk.GenericRepository/wiki/LongCountAsync-and-longCount)
+	- [CountByAsync & CountBy](https://github.com/buzurgmexrubon/Buzruk.GenericRepository/wiki/CountByAsync-and-countBy)
+	- [SaveChangesAsync & SaveChanges](https://github.com/buzurgmexrubon/Buzruk.GenericRepository/wiki/saveChangesAsync-and-saveChanges)
 
 Support & Community
 ========
