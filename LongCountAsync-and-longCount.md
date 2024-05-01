@@ -69,11 +69,3 @@ catch (Exception ex)
 ```
 
 **Remember, robust error handling is crucial in modern development to ensure your application gracefully handles unexpected situations.**
-
-
-
-
-
-
-
-

@@ -57,13 +57,3 @@ Console.WriteLine($"There are {productCount} products in the database.");
 **Which one should you choose?** If you prioritize a smooth user experience, `CountAsync` is your champion. But if immediate confirmation of the count is essential, `Count` has your back.
 
 **Remember, use the right tool for the job, and always count your blessings (entities), asynchronously or synchronously!**
-
-
-
-
-
-
-
-
-
-

@@ -1,6 +1,6 @@
-# Code Examples Galore! Unleash the Power of [Your Package Name]
+# Code Examples Galore! Unleash the Power of Buzruk.GenericRepository
 
-This section equips you with practical code snippets showcasing the core functionalities of [Your Package Name]. Dive into these examples and explore dedicated Wiki pages for each method, providing a comprehensive breakdown of usage and best practices.
+This section equips you with practical code snippets showcasing the core functionalities of Buzruk.GenericRepository. Dive into these examples and explore dedicated Wiki pages for each method, providing a comprehensive breakdown of usage and best practices.
 
 ## CRUD Operations: Effortless Data Management
 

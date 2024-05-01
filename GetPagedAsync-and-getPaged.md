@@ -1,6 +1,6 @@
-# GetPagedAsync & GetPaged: Mastering Pagination in [Your Package Name]
+# GetPagedAsync & GetPaged: Mastering Pagination in Buzruk.GenericRepository
 
-This in-depth guide equips you to conquer large datasets effectively using `GetPagedAsync` and `GetPaged` methods within [Your Package Name]. We'll explore their functionalities, delve into various parameters for customized pagination, and provide illustrative examples to solidify your understanding.
+This in-depth guide equips you to conquer large datasets effectively using `GetPagedAsync` and `GetPaged` methods within Buzruk.GenericRepository. We'll explore their functionalities, delve into various parameters for customized pagination, and provide illustrative examples to solidify your understanding.
 
 ## Understanding GetPagedAsync (Asynchronous) and GetPaged (Synchronous)
 

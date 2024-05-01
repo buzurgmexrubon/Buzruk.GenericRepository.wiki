@@ -1,7 +1,7 @@
 
-# Welcome Aboard! [Your Package Name]: Level Up Your .NET Data Access
+# Welcome Aboard! Buzruk.GenericRepository: Level Up Your .NET Data Access
 
-**Tired of writing boilerplate code for CRUD operations?  Welcome to the future of data access in .NET!**  [Your Package Name] is your **supercharged**, **asynchronous-first** generic repository, designed to **revolutionize** the way you interact with your data.
+**Tired of writing boilerplate code for CRUD operations?  Welcome to the future of data access in .NET!**  Buzruk.GenericRepository is your **supercharged**, **asynchronous-first** generic repository, designed to **revolutionize** the way you interact with your data.
 
 **This modern powerhouse** provides a **unified interface** to work with various entities, allowing you to **focus on building amazing features** while it handles the data interaction heavy lifting. Here's what awaits you:
 
@@ -42,7 +42,7 @@
 
 ## Ready to Experience the Modern Data Access Revolution?
 
-Get started with [Your Package Name] today and unlock a whole new level of efficiency and performance in your .NET data access! Dive deeper into the following sections to explore installation, usage examples, and the full API reference:
+Get started with Buzruk.GenericRepository today and unlock a whole new level of efficiency and performance in your .NET data access! Dive deeper into the following sections to explore installation, usage examples, and the full API reference:
 
 - **Installation**: Effortlessly integrate the package into your project.
 - **Usage Examples**: Practical code snippets to guide you through common operations.

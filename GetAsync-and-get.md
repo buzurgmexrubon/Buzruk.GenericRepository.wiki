@@ -1,8 +1,8 @@
-# GetAsync & Get: Power Up Your Data Retrieval in [Your Package Name]
+# GetAsync & Get: Power Up Your Data Retrieval in Buzruk.GenericRepository
 
-This section dives deep into the `GetAsync` and `Get` methods, your weapons of choice for retrieving entities in [Your Package Name]. We'll explore their functionalities, usage scenarios, comparisons, and best practices to empower you with efficient data access.
+This section dives deep into the `GetAsync` and `Get` methods, your weapons of choice for retrieving entities in Buzruk.GenericRepository. We'll explore their functionalities, usage scenarios, comparisons, and best practices to empower you with efficient data access.
 
-This comprehensive guide empowers you to master the GetAsync and Get methods within [Your Package Name]. We'll delve into their functionalities, explore various usage scenarios with different parameters, and provide examples to illustrate their power.
+This comprehensive guide empowers you to master the GetAsync and Get methods within Buzruk.GenericRepository. We'll delve into their functionalities, explore various usage scenarios with different parameters, and provide examples to illustrate their power.
 
 ## Unveiling the Power of `GetAsync` (Asynchronous):
 
@@ -80,7 +80,7 @@ Here's a quick comparison to help you decide:
 - **Network Latency Matters**: In high-latency network environments, `GetAsync` can outperform `Get` due to its non-blocking nature.
 - **Error Handling**: Implement proper error handling mechanisms to gracefully handle cases where the entity might not be found.
 
-**Remember**: Both GetAsync and Get offer valuable functionalities for retrieving entities. By understanding their strengths, weaknesses, and use cases, you can make informed decisions to optimize your data access strategy in [Your Package Name].
+**Remember**: Both GetAsync and Get offer valuable functionalities for retrieving entities. By understanding their strengths, weaknesses, and use cases, you can make informed decisions to optimize your data access strategy in Buzruk.GenericRepository.
 
 ## Understanding `GetAsync` (Asynchronous) and `Get` (Synchronous)
 
@@ -164,4 +164,4 @@ if (product != null)
 - Leverage predicates for filtering, `orderBy`/`thenBy` for sorting, `includes`/`thenInclude` for eager loading, and `tracking` (if supported) for efficient updates.
 - Always refer to your repository's documentation for complete parameter details and configuration requirements.
 
-By mastering these advanced functionalities, you can unlock the full potential of `GetAsync` and `Get`, enabling you to retrieve and manipulate data with precision and efficiency within [Your Package Name].
+By mastering these advanced functionalities, you can unlock the full potential of `GetAsync` and `Get`, enabling you to retrieve and manipulate data with precision and efficiency within Buzruk.GenericRepository.
